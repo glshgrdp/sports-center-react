@@ -36,7 +36,6 @@ Aynı mantık diğer section’larda da uygulanmıştır.
 
 Projeyi çalıştırmak için:
 
-```bash
 npm install
 npm run dev
 
@@ -72,3 +71,4 @@ Section’ların responsive davranışı (mobil uyum) korunmaya çalışılmış
 ✨ Geliştirici
 
 Bu proje Sports Center ödev projesine göre eğitim amaçlı geliştirilmiştir.
+
